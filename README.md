@@ -2,7 +2,7 @@
 
 Smart horizontal splitter for tall screenshots. It chases natural whitespace near ideal cut points so the resulting slices stay readable and evenly sized.
 
-![Example split](screenshot.png)
+<img src="screenshot.png" alt="Example split" height="400"/>
 
 ## Install
 - Requires Rust (stable) and Cargo.
